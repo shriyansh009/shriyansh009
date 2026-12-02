@@ -1,36 +1,96 @@
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shriyansh-fasate/) 
+<h1 align="center">Hi 👋, I'm Shriyansh Fasate</h1>
 
-I'm a final-year AI & Data Science student , building full-stack applications that put machine learning and generative AI into production. My focus is on bridging the gap between research-grade AI and real-world usability — from RAG pipelines that surface insight from documents, to intelligent systems that understand voice and predict behavior from time-series data.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1500&color=2F81F7&center=true&vCenter=true&width=640&lines=AI+%26+Data+Science+Engineer;Software+developer+%7C+FastAPI+%26+React;Building+RAG+pipelines+and+real-time+systems" alt="Typing intro" />
+</p>
 
-I care about end-to-end ownership: designing the backend, wiring the AI layer, shipping the frontend, and optimizing the whole stack. If I'm building something, it works at scale and it ships.
+<p align="center">
+  <a href="https://www.linkedin.com/in/shriyansh-fasate/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/shriyanshfasate"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="mailto:shriyanshfasate0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
+---
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![.](https://github-readme-stats-eight-theta.vercel.app/api?username=shriyansh009&show_icons=true&theme=algolia&include_all_commits=true&count_private=true)
-<br/>
-[![GitHub Streak](https://streak-stats.vercel.app?user=shriyansh009&theme=tokyonight)](https://git.io/streak-stats)
+## About me
 
-👀 Profile Views
+I'm an AI & Data Science engineer who builds full-stack applications that put machine learning and generative AI into production. I like closing the gap between research-grade AI and real-world usability: RAG pipelines that surface insight from documents, systems that understand voice, and models that predict behavior from time-series data.
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=shriyansh009&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" /> </p>
+I care about end-to-end ownership: designing the backend, wiring the AI layer, shipping the frontend and tuning the whole stack.
+
+- 🔭 Currently building **AI-powered interview and real-time moderation systems**
+- 🛠️ Experienced with **secure REST APIs, JWT / OAuth2 and role-based access control**
+- 💬 Ask me about **FastAPI, Flask, RAG, PostgreSQL and Redis Streams**
+
+---
+
+## Tech stack
+
+**Languages & web**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,c,html,css,react,bootstrap" alt="Languages and web" />
+</p>
+
+**Backend, databases & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,postgres,mysql,sqlite,redis,docker,githubactions,linux,postman" alt="Backend and DevOps" />
+</p>
+
+**Data, ML & computer vision**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv" alt="Data and ML" />
+  <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Tools" />
+</p>
+
+---
+
+## Featured projects
+
+### 🎙️ AI Interview Intelligence Platform
+`React` `FastAPI` `PostgreSQL` `ChromaDB` `Gemini / Mistral`
+
+An AI-powered interview platform with automated resume intelligence, speech transcription and RAG-driven interview workflows. A ChromaDB semantic retrieval pipeline with context-aware query indexing improves the relevance of the candidate profiles it retrieves.
+
+### 🛡️ StreamGuard: Real-Time Content Moderation Pipeline
+`Python` `FastAPI` `WebSockets` `Redis Streams` `PostgreSQL` `SQLAlchemy` `Docker`
+
+An asynchronous WebSocket ingestion pipeline that separates real-time message handling from background processing using Redis Streams. A machine-learning text classification engine gives context-aware toxicity scores and triggers automated safety enforcement.
+
+### 💇 AR Hairstyle Try-On
+`Python` `OpenCV` `MediaPipe`
+
+A real-time augmented reality prototype built during my internship at QuoreTex Technologies. It uses MediaPipe Face Mesh and an optimized face-tracking pipeline for low-latency overlays across multiple styles.
+
+---
+
+## Experience
+
+**Software Engineer Intern, QuoreTex Technologies Pvt. Ltd.** (Jun 2025 – Jan 2026)
+- Designed a secure REST API backend with Flask, PostgreSQL and decorator-driven role-based access control.
+- Built responsive interfaces with HTML5, JavaScript and CSS3 that enforce multi-tier approval workflows through the API.
+
+---
 
 ## Achievements
 
-IPR filed for the ARIMA Toll Management system &nbsp;·&nbsp; Intel Unnati — GPS Toll System Simulation
+- 📜 **Intellectual Property filed** (Reg. No. SW-20018/2025): Real-Time Toll Management and Speed Prediction using ARIMA on a custom geospatial dataset, with 6.857% MAPE, 0.890 MAE and 1.073 RMSE.
+- 🏆 **Intel Unnati Industrial Training Program** (2024): GPS-Based Toll Collection System Simulation.
+- 👥 **GDG AIML Domain Member**: ran hands-on workshops on GitHub, AI/ML and computer vision for 300+ students.
 
-<!-- <p align="center"> 
-  <samp>
-    Profile Views Count
-  </samp>
+---
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shriyansh009&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
-<p align="center"> 
-  <img src="https://profile-viewcountergithub.onrender.com/count.svg" alt="profile views" /> 
-</p> -->
-
-<div align="center">
-
-
-
